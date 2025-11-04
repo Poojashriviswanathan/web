@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Feedback Page</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<center>
+    <h1>VJSIDDHUVLOGS</h1>
+    <a href="https://www.youtube.com/">Youtube</a><br><br>
+    <img src="vj image.jpg"><br><br>
+    <a href="https://youtu.be/tAjwXyaZTZM?si=O9R7ZmdeqZvPk-KI">Kodaikanal Series</a>
+    <div class="Searchbar">
+        <input id="feedback" placeholder="Enter your Feedback">
+    </div>
+    <button onclick="submitFeedback()">Submit</button>
+
+</center>
+
+<script>
+function submitFeedback() {
+    let text = document.getElementById("feedback").value;
+    if(text === "") {
+        alert("Please enter feedback!");
+    } else {
+        alert("Thank you for your feedback!");
+        window.location.href = "thankyou.html"; 
+    }
+}
+</script>
+
+</body>
+</html>

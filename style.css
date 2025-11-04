@@ -1,0 +1,9 @@
+.Searchbar{
+    margin-top: 0%;
+    text-align: center;
+}
+button{
+    background-color:blue;
+    box-sizing:border-box;
+    cursor: pointer;
+}
